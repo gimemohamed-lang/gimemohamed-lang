@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-v3.svg" alt="Zeyad Mohamed ElFaramawy — AI Engineer, Machine Learning Engineer, Mobile App Developer" width="100%" />
+<img src="./assets/profile-v4.svg" alt="Zeyad Mohamed ElFaramawy — AI Engineer, Machine Learning Engineer, Mobile App Developer" width="100%" />
 
 [![Portfolio](https://img.shields.io/badge/WATCH_THE_FILM-Portfolio-C6F542?style=for-the-badge&logoColor=black)](https://zeyad-genai.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zeyad-el-faramawy-900547342)
